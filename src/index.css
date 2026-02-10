@@ -1,0 +1,151 @@
+/* ORBITAL FORGE - Global Styles */
+/* Dark Industrial Warhammer 40K / Alien Aesthetic */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Core Colors */
+  --color-bg-darkest: #050505;
+  --color-bg-dark: #0a0a0a;
+  --color-bg-medium: #1a1a1a;
+  --color-bg-light: #2d2d2d;
+
+  /* Metal/Industrial Colors */
+  --color-rust: #8b4513;
+  --color-rust-dark: #5c2d0a;
+  --color-gold: #d4a84b;
+  --color-bronze: #a87932;
+
+  /* Warning/Hazard Colors */
+  --color-warning-yellow: #d4a84b;
+  --color-danger-red: #c9302c;
+  --color-operational-green: #4a9f4a;
+
+  /* Text Colors */
+  --color-text-primary: #e0e0e0;
+  --color-text-secondary: #888888;
+  --color-text-muted: #555555;
+
+  /* UI Colors */
+  --color-border: #3d3d3d;
+  --color-border-light: #555555;
+
+  /* Fonts */
+  font-family: 'Courier New', 'Consolas', monospace;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-darkest);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-bg-darkest);
+  overflow-x: hidden;
+}
+
+/* Apply noise texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+#root {
+  width: 100%;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  margin: 0;
+  color: var(--color-gold);
+}
+
+/* Links */
+a {
+  color: var(--color-gold);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-rust);
+}
+
+/* Buttons */
+button {
+  font-family: 'Courier New', monospace;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Custom Selection */
+::selection {
+  background: var(--color-rust);
+  color: var(--color-gold);
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+  background: var(--color-bg-darkest);
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-dark);
+  border-left: 1px solid var(--color-border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color-rust) 0%, var(--color-rust-dark) 100%);
+  border: 1px solid var(--color-gold);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, var(--color-bronze) 0%, var(--color-rust) 100%);
+}
+
+/* Utility Classes */
+.text-gold { color: var(--color-gold); }
+.text-rust { color: var(--color-rust); }
+.text-danger { color: var(--color-danger-red); }
+.text-operational { color: var(--color-operational-green); }

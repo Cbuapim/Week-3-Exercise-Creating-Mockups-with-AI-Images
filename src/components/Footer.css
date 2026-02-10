@@ -1,0 +1,233 @@
+.footer {
+  background: linear-gradient(180deg, #0a0a0a 0%, #050505 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-warning-stripe {
+  height: 20px;
+  background: repeating-linear-gradient(
+    45deg,
+    #d4a84b,
+    #d4a84b 20px,
+    #1a1a1a 20px,
+    #1a1a1a 40px
+  );
+}
+
+.footer-scanlines {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.2) 2px,
+    rgba(0, 0, 0, 0.2) 4px
+  );
+  pointer-events: none;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 4rem 2rem 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.footer-section {
+  position: relative;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.footer-logo .logo-icon {
+  font-size: 2rem;
+  color: #d4a84b;
+  text-shadow: 0 0 10px rgba(212, 168, 75, 0.5);
+}
+
+.footer-logo .logo-text {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 1.3rem;
+  color: #d4a84b;
+  letter-spacing: 3px;
+}
+
+.footer-tagline {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  padding-left: 1rem;
+  border-left: 2px solid #8b4513;
+}
+
+.station-id {
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  color: #4a9f4a;
+  line-height: 1.8;
+  padding: 1rem;
+  background: rgba(74, 159, 74, 0.1);
+  border: 1px solid rgba(74, 159, 74, 0.3);
+}
+
+.footer-heading {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 1rem;
+  color: #d4a84b;
+  letter-spacing: 3px;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #3d3d3d;
+}
+
+.heading-prefix {
+  color: #8b4513;
+  margin-right: 0.5rem;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  font-family: 'Courier New', monospace;
+  font-size: 0.85rem;
+  color: #888;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #1a1a1a;
+  transition: color 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #d4a84b;
+}
+
+.footer-links li.highlight {
+  color: #c9302c;
+}
+
+.link-prefix {
+  color: #8b4513;
+  margin-right: 0.5rem;
+  font-size: 0.7rem;
+}
+
+.certifications {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.cert {
+  font-family: 'Courier New', monospace;
+  font-size: 0.65rem;
+  color: #d4a84b;
+  padding: 0.3rem 0.6rem;
+  border: 1px solid #8b4513;
+  background: rgba(139, 69, 19, 0.2);
+  letter-spacing: 1px;
+}
+
+.coordinates {
+  background: #0d0d0d;
+  padding: 1rem;
+  border: 1px solid #3d3d3d;
+}
+
+.coord-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+}
+
+.coord-label {
+  color: #666;
+}
+
+.coord-value {
+  color: #4a9f4a;
+  font-weight: bold;
+}
+
+.nav-note {
+  font-family: 'Courier New', monospace;
+  font-size: 0.75rem;
+  color: #c9302c;
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+
+.footer-bottom {
+  text-align: center;
+}
+
+.footer-line {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #3d3d3d, transparent);
+  margin-bottom: 2rem;
+}
+
+.footer-bottom-content {
+  padding: 1rem;
+}
+
+.copyright {
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  color: #555;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.disclaimer {
+  font-family: 'Courier New', monospace;
+  font-size: 0.7rem;
+  color: #444;
+  font-style: italic;
+}
+
+.imperial-seal {
+  margin-top: 1.5rem;
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 1rem;
+  color: #8b4513;
+  letter-spacing: 4px;
+  text-shadow: 0 0 10px rgba(139, 69, 19, 0.5);
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .footer-container {
+    padding: 2rem 1rem;
+  }
+
+  .certifications {
+    justify-content: center;
+  }
+}
